@@ -110,7 +110,7 @@ export default function LandingPage() {
           </div>
           <div className="grid sm:grid-cols-3 gap-5">
             {STEPS.map((step, i) => (
-              <div key={step.num} className="relative p-7" style={card}>
+              <div key={step.num} className="relative p-7 rounded-2xl" style={card}>
                 <div className="absolute top-0 left-5 right-5 h-0.5 rounded-full"
                   style={{ background: ['linear-gradient(90deg,#7c3aed,#a855f7)','linear-gradient(90deg,#dc2626,#ec4899)','linear-gradient(90deg,#6366f1,#7c3aed)'][i] }} />
                 <span className="text-4xl block mb-5">{step.icon}</span>
@@ -135,7 +135,7 @@ export default function LandingPage() {
           </div>
           <div className="grid sm:grid-cols-2 gap-4">
             {WHY.map((item, i) => (
-              <div key={item.title} className="flex gap-4 p-5" style={card}>
+              <div key={item.title} className="flex gap-4 p-5 rounded-2xl" style={card}>
                 <div className="w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-xl text-xl"
                   style={{ background: i%2===0 ? 'linear-gradient(135deg,rgba(124,58,237,.18),rgba(168,85,247,.18))' : 'linear-gradient(135deg,rgba(220,38,38,.18),rgba(236,72,153,.18))' }}>
                   {item.icon}
@@ -159,7 +159,7 @@ export default function LandingPage() {
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             {USECASES.map((f, i) => (
-              <div key={f.title} className="p-5 text-center transition-all hover:-translate-y-1 duration-200" style={card}>
+              <div key={f.title} className="p-5 rounded-2xl text-center transition-all hover:-translate-y-1 duration-200" style={card}>
                 <div className="w-12 h-12 flex items-center justify-center rounded-2xl text-2xl mx-auto mb-3"
                   style={{ background: ['linear-gradient(135deg,rgba(124,58,237,.18),rgba(168,85,247,.18))','linear-gradient(135deg,rgba(220,38,38,.18),rgba(236,72,153,.18))','linear-gradient(135deg,rgba(99,102,241,.18),rgba(124,58,237,.18))','linear-gradient(135deg,rgba(244,63,94,.18),rgba(220,38,38,.18))'][i] }}>
                   {f.icon}
